@@ -68,4 +68,3 @@ for category in "${!categories[@]}"; do
   fi
   echo "-$category: $tx_count transactions (\$$approved approved, $issues issues) $tag"
 done | sort
-CARD_NUMBER=4111-2222-3333-4444
